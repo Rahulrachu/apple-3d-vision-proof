@@ -2,24 +2,33 @@
 
 # 🍎 Apple 3D Vision Proof
 
-### SfM · Multiview Geometry · Stereo & Monocular Depth · Tiny NeRF
+### SfM · Multiview Geometry · Stereo & Monocular Depth · Tiny NeRF · Captured Photos · VGGT
 
-**From pixels to geometry to neural rendering — five from-scratch proof projects that reconstruct, validate, measure, and render 3D structure.**
+**From pixels to geometry to neural rendering — seven proof projects plus a paper report, reconstructing, validating, measuring, and rendering 3D structure. Résumé v5.**
 
-[![Status](https://img.shields.io/badge/status-5%20proof%20projects-2ea44f?style=for-the-badge)](#-projects)
+[![Status](https://img.shields.io/badge/status-v5%20%C2%B7%207%20projects-2ea44f?style=for-the-badge)](#-projects)
 [![Matches](https://img.shields.io/badge/matches-97.3%25-0969da?style=for-the-badge)](#-metrics)
 [![Multiview](https://img.shields.io/badge/multiview-0.63%20cm-8250df?style=for-the-badge)](#-metrics)
 [![Stereo](https://img.shields.io/badge/stereo-90.4%25-d29922?style=for-the-badge)](#-metrics)
 [![NeRF](https://img.shields.io/badge/Tiny%20NeRF-PSNR%2030.2%20dB-ff6b35?style=for-the-badge)](#-projects)
-[![Portfolio](https://img.shields.io/badge/Portfolio-R%C3%A9sum%C3%A9-111111?style=for-the-badge&logo=apple&logoColor=white)](https://rahulrachu.github.io/apple-3d-vision-proof/portfolio.html)
+[![VGGT](https://img.shields.io/badge/VGGT-compare-6f42c1?style=for-the-badge)](#-projects)
+[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b?style=for-the-badge)](paper-report.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-R%C3%A9sum%C3%A9%20v5-111111?style=for-the-badge&logo=apple&logoColor=white)](https://rahulrachu.github.io/apple-3d-vision-proof/portfolio.html)
 
-[🎬 Demo](#-demo) · [📊 Metrics](#-metrics) · [🧩 Projects](#-projects) · [🏗️ Architecture](#%EF%B8%8F-architecture) · [👤 Portfolio / Résumé](#-portfolio--r%C3%A9sum%C3%A9)
+[🎬 Demo](#-demo) · [📊 Metrics](#-metrics) · [🧩 Projects](#-projects) · [📄 Paper](#-paper-report) · [🏗️ Architecture](#%EF%B8%8F-architecture) · [👤 Portfolio / Résumé v5](#-portfolio--r%C3%A9sum%C3%A9-v5)
 
 ![Apple 3D Vision preview](assets/preview.png)
 
 </div>
 
 ---
+
+## 🆕 What's New in v5
+
+- 📸 **Captured-Photo SfM** — SfM on independently captured photos
+- 🧠 **VGGT Compare** — classical baseline vs learned VGGT evaluation
+- 📄 **Paper Report** — full write-up as PDF
+- 👤 **Résumé v5** — updated portfolio showcase
 
 ## 🎬 Demo
 
@@ -49,9 +58,11 @@ Stereo   ██████████████████░░  90.4%
 | Stereo Depth | **90.4%** within 1 px of ground truth |
 | Monocular Depth | AbsRel **0.150** (baseline 0.488) · correlation **0.941** · δ1 **0.78** |
 | Tiny NeRF | PSNR **30.2 dB** · novel 2× zoom render |
+| Captured-Photo SfM | See archive + paper report |
+| VGGT Compare | See archive + paper report |
 
 > [!NOTE]
-> Measured, not claimed — metrics above are as reported in the live portfolio for these proof projects.
+> Measured, not claimed — metrics above are as reported in the live portfolio; captured/VGGT details are in the archives and paper.
 
 ## 🧩 Projects
 
@@ -62,14 +73,26 @@ Stereo   ██████████████████░░  90.4%
 | 3 | **Stereo Depth Proof** | [📦 `stereo-depth-proof.zip`](stereo-depth-proof.zip) | Block-matching disparity | **90.4%** within 1 px |
 | 4 | **Monocular Depth** | [📦 `monocular-depth.zip`](monocular-depth.zip) | Patch-feature ridge, single image | AbsRel **0.150** |
 | 5 | **Tiny NeRF** | [📦 `tiny-nerf.zip`](tiny-nerf.zip) | Positional-encoding MLP, manual Adam | PSNR **30.2 dB** |
+| 6 | **Captured-Photo SfM** 🆕 | [📦 `captured-photo-sfm.zip`](captured-photo-sfm.zip) | SfM on captured photos | Real capture |
+| 7 | **VGGT Compare** 🆕 | [📦 `vggt-compare.zip`](vggt-compare.zip) | Classical vs VGGT learned matcher/model | Benchmark |
 
-## 👤 Portfolio / Résumé
+## 📄 Paper Report
 
 <div align="center">
 
-### 🌐 [Open the live Portfolio / Résumé →](https://rahulrachu.github.io/apple-3d-vision-proof/portfolio.html)
+### 📕 [Read the Paper Report (PDF) →](paper-report.pdf)
 
-Source: [`portfolio.html`](portfolio.html) · GitHub: [@Rahulrachu](https://github.com/Rahulrachu)
+Full methods, metrics, and honest scope for the proof projects.
+
+</div>
+
+## 👤 Portfolio / Résumé v5
+
+<div align="center">
+
+### 🌐 [Open the live Portfolio / Résumé v5 →](https://rahulrachu.github.io/apple-3d-vision-proof/portfolio.html)
+
+Source: [`portfolio.html`](portfolio.html) · Paper: [`paper-report.pdf`](paper-report.pdf) · GitHub: [@Rahulrachu](https://github.com/Rahulrachu)
 
 </div>
 
@@ -77,7 +100,7 @@ Source: [`portfolio.html`](portfolio.html) · GitHub: [@Rahulrachu](https://gith
 
 ```mermaid
 flowchart LR
-    A["Real Images"] --> B["Feature Detection"]
+    A["Real and Captured Photos"] --> B["Feature Detection"]
     B --> C["Matching 97.3%"]
     C --> D["Multiview Geometry 0.63 cm"]
     D --> E["Pose and Rotation 0.252 deg"]
@@ -87,35 +110,40 @@ flowchart LR
     A --> I["Single Image"]
     I --> J["Monocular Depth AbsRel 0.150"]
     F --> K["Tiny NeRF PSNR 30.2 dB"]
+    A --> Q["VGGT Compare"]
+    F --> Q
     H --> L["3D Result"]
     J --> L
     F --> L
     K --> M["Novel Views"]
     L --> N["Orbit Demo"]
-    L --> O["Preview"]
-    M --> P["Portfolio"]
+    Q --> R["Paper Report"]
+    L --> R
+    M --> P["Portfolio Resume v5"]
     N --> P
+    R --> P
 ```
 
 ### Pipeline
 
-1. **Capture** — real images, stereo pairs, and single-view inputs.
-2. **Match** — detect and match features across views (**97.3%** inliers).
-3. **Solve geometry** — multiview validation (**0.63 cm** RMSE) and rotation (**0.252°** error).
-4. **Reconstruct** — SfM 3D structure from real images.
-5. **Estimate depth** — stereo (**90.4%** within 1 px) and monocular (AbsRel **0.150**).
-6. **Render** — Tiny NeRF novel-view synthesis (PSNR **30.2 dB**).
-7. **Showcase** — preview, orbit demo, and live portfolio.
+1. **Capture** — real, captured, stereo, and single-view inputs.
+2. **Match** — features across views (**97.3%** inliers).
+3. **Solve geometry** — multiview (**0.63 cm** RMSE), rotation (**0.252°**).
+4. **Reconstruct** — SfM, including captured-photo SfM.
+5. **Estimate depth** — stereo (**90.4%**) and monocular (AbsRel **0.150**).
+6. **Render & compare** — Tiny NeRF (PSNR **30.2 dB**) and VGGT comparison.
+7. **Publish** — paper report, preview, orbit demo, portfolio / résumé v5.
 
 ## 🛠️ Skills Demonstrated
 
-| Area | Evidence in this repo |
+| Area | Evidence |
 | --- | --- |
-| 3D reconstruction | Real-Image SfM |
-| Camera / multiview geometry | Multiview Geometry Proof |
-| Depth estimation | Stereo Depth + Monocular Depth |
+| 3D reconstruction | Real-Image + Captured-Photo SfM |
+| Multiview geometry | Multiview Geometry Proof |
+| Depth estimation | Stereo + Monocular Depth |
 | Neural rendering | Tiny NeRF |
-| Visual communication | Preview, orbit GIF, live portfolio |
+| Learned-model evaluation | VGGT Compare |
+| Research communication | Paper report, preview, GIF, live portfolio |
 
 ## 📁 Repository Structure
 
@@ -123,7 +151,10 @@ flowchart LR
 apple-3d-vision-proof/
 ├── README.md
 ├── portfolio.html
+├── paper-report.pdf
 ├── real-image-sfm.zip
+├── captured-photo-sfm.zip
+├── vggt-compare.zip
 ├── multiview-geometry-proof.zip
 ├── stereo-depth-proof.zip
 ├── monocular-depth.zip
@@ -135,23 +166,21 @@ apple-3d-vision-proof/
 
 ## 🚀 Explore
 
-1. Open the [live portfolio](https://rahulrachu.github.io/apple-3d-vision-proof/portfolio.html) for the showcase.
-2. Download a project archive from the table above.
-3. Unzip it locally and follow the instructions inside that project.
-4. Compare your run against the metrics scoreboard.
+1. Read the [paper report](paper-report.pdf) and [live portfolio](https://rahulrachu.github.io/apple-3d-vision-proof/portfolio.html).
+2. Download a project archive above, unzip, and follow its instructions.
+3. Compare your run against the metrics scoreboard.
 
 ## ✨ Highlights
 
-- ✅ **97.3%** inliers · **0.252°** rotation error · **1.83%** median depth error
-- ✅ **0.63 cm** multiview RMSE · **90.4%** stereo within 1 px
+- ✅ **97.3%** inliers · **0.252°** rotation · **1.83%** depth error · **0.63 cm** multiview · **90.4%** stereo
 - ✅ Monocular AbsRel **0.150** · Tiny NeRF PSNR **30.2 dB**
-- ✅ Classical geometry **and** neural rendering, from scratch
-- ✅ Visual preview + animated orbit demo + live portfolio / résumé
+- ✅ Captured-photo SfM + VGGT comparison + paper report (v5)
+- ✅ Preview + orbit GIF + live portfolio / résumé v5
 
 ---
 
 <div align="center">
 
-**Built by [Rahulrachu](https://github.com/Rahulrachu) · [Portfolio / Résumé](https://rahulrachu.github.io/apple-3d-vision-proof/portfolio.html) · Apple 3D Vision Proof**
+**Built by [Rahulrachu](https://github.com/Rahulrachu) · [Portfolio / Résumé v5](https://rahulrachu.github.io/apple-3d-vision-proof/portfolio.html) · [Paper](paper-report.pdf) · Apple 3D Vision Proof**
 
 </div>
